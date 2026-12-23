@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:6366f1,50:a855f7,100:ec4899&height=200&section=header&text=smallpeanutbaby&fontSize=54&fontColor=ffffff&fontAlignY=38&desc=AI%20Agent%20Builder%20%C2%B7%20.NET%20%26%20TypeScript&descAlignY=60&descSize=18&animation=fadeIn" alt="Header Banner" />
+  <img width="100%" src="./assets/header.svg" alt="smallpeanutbaby" />
 </p>
 
 <p align="center">
@@ -119,5 +119,5 @@
 </p>
 
 <p align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ec4899,50:a855f7,100:6366f1&height=110&section=footer" alt="Footer Banner" />
+  <img width="100%" src="./assets/footer.svg" alt="Footer Banner" />
 </p>
