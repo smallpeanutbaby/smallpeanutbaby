@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1200&color=7C3AED&center=true&vCenter=true&width=680&lines=%E4%BD%A0%E5%A5%BD%EF%BC%8C%E6%88%91%E6%98%AF+smallpeanutbaby+%F0%9F%A5%9C;AI+Agent+%E6%8E%A2%E7%B4%A2%E8%80%85+%C2%B7+%E7%83%AD%E7%88%B1%E6%A1%8C%E9%9D%A2%E7%AB%AF%E4%B8%8E%E5%BC%80%E5%8F%91%E8%80%85%E5%B7%A5%E5%85%B7;.NET+%2F+TypeScript+%2F+Python+%E5%85%A8%E6%A0%88%E5%AE%9E%E8%B7%B5" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1200&color=7C3AED&center=true&vCenter=true&width=680&lines=Hi+there%2C+I'm+smallpeanutbaby+%F0%9F%A5%9C;AI+Enthusiast+Exploring+Agent+Development;Crafting+.NET+%C2%B7+TypeScript+%C2%B7+Python+Dev+Tools" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -14,17 +14,16 @@
 
 ---
 
-### 🧑‍💻 关于我
+### 🧑‍💻 About Me
 
-> 专注于 **AI Agent 工程化**、本地优先桌面端应用与高效开发者工具，享受从 0 到 1 把想法做成顺手工具的过程。
+> Focused on **AI Agent engineering**, local-first desktop apps, and developer tools — turning ideas into fast, practical software.
 
-- 🤖 **聚焦方向**：多 Agent 协作工作台、MCP 生态集成、AI 编码工作流与浏览器自动化
-- 🛠️ **核心主力**：`.NET 10 / C#`、`TypeScript / Electron / React`、`Python`
-- 💡 **开源理念**：本地优先、克制简洁、代码透明可审计，欢迎交流想法、提 Issue 或 PR！
+- 🤖 **Focus Areas**: Multi-agent workspaces, MCP integrations, AI coding workflows, and browser automation
+- 🛠️ **Core Stack**: `.NET 10 / C#`, `TypeScript / Electron / React`, `Python`
 
 ---
 
-### 🚀 精选开源项目
+### 🚀 Featured Projects
 
 <table>
   <tr>
@@ -34,7 +33,7 @@
         &nbsp;
         <img src="https://img.shields.io/github/stars/smallpeanutbaby/little-peanut-agent?style=flat-square&logo=github&color=f59e0b&label=" alt="Stars" />
       </h4>
-      <p>面向本地项目工作的桌面 AI Agent 工作台，集成多模型对话、Plan 规划、Pipeline 编排与 MCP 扩展。</p>
+      <p>Local-first desktop AI Agent workbench unifying multi-model chat, planning, pipelines, and MCP extensions.</p>
       <sub><code>TypeScript</code> · <code>Electron</code> · <code>React</code> · <code>MCP</code> · <code>SQLite</code></sub>
     </td>
     <td width="50%" valign="top">
@@ -43,7 +42,7 @@
         &nbsp;
         <img src="https://img.shields.io/github/stars/smallpeanutbaby/Isles-Browser?style=flat-square&logo=github&color=f59e0b&label=" alt="Stars" />
       </h4>
-      <p>完全开源、本地优先、壳核分离的现代防检测指纹浏览器，零云端上报与深度加固内核。</p>
+      <p>Open-source, local-first anti-detect browser with shell/core separation and a hardened Chromium kernel.</p>
       <sub><code>.NET 10</code> · <code>C#</code> · <code>Chromium</code> · <code>SQLite</code> · <code>MCP</code></sub>
     </td>
   </tr>
@@ -54,7 +53,7 @@
         &nbsp;
         <img src="https://img.shields.io/github/stars/smallpeanutbaby/ChatPilot?style=flat-square&logo=github&color=f59e0b&label=" alt="Stars" />
       </h4>
-      <p>用一部手机，通过微信远程指挥所有电脑上的 AI 编码 Agent（Claude Code / Codex 等）。</p>
+      <p>Command AI coding agents (Claude Code, Codex, and more) on all your computers from WeChat on your phone.</p>
       <sub><code>.NET 10</code> · <code>C#</code> · <code>AI Agent</code> · <code>Cross-Platform</code></sub>
     </td>
     <td width="50%" valign="top">
@@ -63,7 +62,7 @@
         &nbsp;
         <img src="https://img.shields.io/github/stars/smallpeanutbaby/CrewTerm?style=flat-square&logo=github&color=f59e0b&label=" alt="Stars" />
       </h4>
-      <p>在一个终端里同时指挥多个 AI 编程 Agent 的跨平台工作台，支持 Windows / Linux / macOS。</p>
+      <p>Cross-platform terminal workbench for orchestrating multiple AI coding agents side by side across Windows, Linux, and macOS.</p>
       <sub><code>.NET 10</code> · <code>C#</code> · <code>Terminal</code> · <code>Multi-Agent</code></sub>
     </td>
   </tr>
@@ -71,17 +70,17 @@
 
 ---
 
-### 🧰 技术栈
+### 🧰 Tech Stack
 
-| 分类 | 技术与工具 |
+| Category | Technologies & Tools |
 | :---: | :--- |
-| **核心语言** | ![C#](https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white&style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white&style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=333&style=flat-square) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=flat-square) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white&style=flat-square) ![CSS](https://img.shields.io/badge/CSS-1572B6?logo=css&logoColor=white&style=flat-square) ![Shell](https://img.shields.io/badge/Shell-4EAA25?logo=gnubash&logoColor=white&style=flat-square) |
-| **框架与生态** | ![.NET](https://img.shields.io/badge/.NET-512BD4?logo=dotnet&logoColor=white&style=flat-square) ![Avalonia](https://img.shields.io/badge/Avalonia-8B44AC?logo=avaloniaui&logoColor=white&style=flat-square) ![Electron](https://img.shields.io/badge/Electron-47848F?logo=electron&logoColor=white&style=flat-square) ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=222&style=flat-square) ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white&style=flat-square) ![Chromium](https://img.shields.io/badge/Chromium-4285F4?logo=googlechrome&logoColor=white&style=flat-square) ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white&style=flat-square) ![MCP](https://img.shields.io/badge/MCP-181717?logo=modelcontextprotocol&logoColor=white&style=flat-square) |
-| **工具与环境** | ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white&style=flat-square) ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white&style=flat-square) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white&style=flat-square) ![Linux](https://img.shields.io/badge/Linux-343846?logo=linux&logoColor=white&style=flat-square) ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?logo=ubuntu&logoColor=white&style=flat-square) |
+| **Languages** | ![C#](https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white&style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white&style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=333&style=flat-square) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=flat-square) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white&style=flat-square) ![CSS](https://img.shields.io/badge/CSS-1572B6?logo=css&logoColor=white&style=flat-square) ![Shell](https://img.shields.io/badge/Shell-4EAA25?logo=gnubash&logoColor=white&style=flat-square) |
+| **Frameworks & Ecosystem** | ![.NET](https://img.shields.io/badge/.NET-512BD4?logo=dotnet&logoColor=white&style=flat-square) ![Avalonia](https://img.shields.io/badge/Avalonia-8B44AC?logo=avaloniaui&logoColor=white&style=flat-square) ![Electron](https://img.shields.io/badge/Electron-47848F?logo=electron&logoColor=white&style=flat-square) ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=222&style=flat-square) ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white&style=flat-square) ![Chromium](https://img.shields.io/badge/Chromium-4285F4?logo=googlechrome&logoColor=white&style=flat-square) ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white&style=flat-square) ![MCP](https://img.shields.io/badge/MCP-181717?logo=modelcontextprotocol&logoColor=white&style=flat-square) |
+| **Tools & Platforms** | ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white&style=flat-square) ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white&style=flat-square) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white&style=flat-square) ![Linux](https://img.shields.io/badge/Linux-343846?logo=linux&logoColor=white&style=flat-square) ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?logo=ubuntu&logoColor=white&style=flat-square) |
 
 ---
 
-### 📊 GitHub 数据看板
+### 📊 GitHub Analytics
 
 <p align="center">
   <img height="175" src="https://github-readme-stats.vercel.app/api?username=smallpeanutbaby&show_icons=true&hide_border=true&border_radius=12&bg_color=0,EC6C6C,FFD479,FFFC79,73FA79&theme=graywhite&count_private=true" alt="smallpeanutbaby's GitHub stats" />
@@ -105,16 +104,16 @@
   </picture>
 </p>
 
-<!-- 如需加入 Repobeats 最近 30 天贡献图表，登录 https://repobeats.axiom.co/ 生成 Embed 链接后取消下面注释并替换 ID：
+<!-- Optional: Add Repobeats 30-day activity chart by signing in at https://repobeats.axiom.co/ and replacing YOUR_EMBED_ID below:
 <p align="center">
-  <img src="https://repobeats.axiom.co/api/embed/你的专属ID.svg" alt="Repobeats analytics" />
+  <img src="https://repobeats.axiom.co/api/embed/YOUR_EMBED_ID.svg" alt="Repobeats analytics" />
 </p>
 -->
 
 <p align="center">
-  <sub><strong>GitHub Roast 评分卡</strong></sub><br /><br />
+  <sub><strong>GitHub Roast Score Card</strong></sub><br /><br />
   <a href="https://ghfind.com/u/smallpeanutbaby?ref=badge">
-    <img src="https://ghfind.com/api/card/mini/smallpeanutbaby?variant=radar&theme=dark" alt="GitHub Roast 评分卡" />
+    <img src="https://ghfind.com/api/card/mini/smallpeanutbaby?variant=radar&theme=dark" alt="GitHub Roast Score Card" />
   </a>
 </p>
 
