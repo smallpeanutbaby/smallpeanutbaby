@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1200&color=7C3AED&center=true&vCenter=true&width=680&lines=Hi+there%2C+I'm+smallpeanutbaby+%F0%9F%A5%9C;AI+Enthusiast+Exploring+Agent+Development;Crafting+.NET+%C2%B7+TypeScript+%C2%B7+Python+Dev+Tools" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1200&color=7C3AED&center=true&vCenter=true&width=680&lines=Hi+there%2C+I'm+smallpeanutbaby+%F0%9F%A5%9C;AI+Enthusiast+Exploring+Agent+Development;Crafting+.NET+%C2%B7+Java+%C2%B7+TypeScript+%C2%B7+Python" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -19,7 +19,7 @@
 > Focused on **AI Agent engineering**, local-first desktop apps, and developer tools — turning ideas into fast, practical software.
 
 - 🤖 **Focus Areas**: Multi-agent workspaces, MCP integrations, AI coding workflows, and browser automation
-- 🛠️ **Core Stack**: `.NET 10 / C#`, `TypeScript / Electron / React`, `Python`
+- 🛠️ **Core Stack**: `.NET / C#`, `Java`, `TypeScript / Electron / React`, `Python`
 
 ---
 
@@ -74,7 +74,7 @@
 
 | Category | Technologies & Tools |
 | :---: | :--- |
-| **Languages** | ![C#](https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white&style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white&style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=333&style=flat-square) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=flat-square) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white&style=flat-square) ![CSS](https://img.shields.io/badge/CSS-1572B6?logo=css&logoColor=white&style=flat-square) ![Shell](https://img.shields.io/badge/Shell-4EAA25?logo=gnubash&logoColor=white&style=flat-square) |
+| **Languages** | ![C#](https://img.shields.io/badge/C%23-512BD4?logo=dotnet&logoColor=white&style=flat-square) ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white&style=flat-square) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white&style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=333&style=flat-square) ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white&style=flat-square) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white&style=flat-square) ![CSS](https://img.shields.io/badge/CSS-1572B6?logo=css&logoColor=white&style=flat-square) ![Shell](https://img.shields.io/badge/Shell-4EAA25?logo=gnubash&logoColor=white&style=flat-square) |
 | **Frameworks & Ecosystem** | ![.NET](https://img.shields.io/badge/.NET-512BD4?logo=dotnet&logoColor=white&style=flat-square) ![Avalonia](https://img.shields.io/badge/Avalonia-8B44AC?logo=avaloniaui&logoColor=white&style=flat-square) ![Electron](https://img.shields.io/badge/Electron-47848F?logo=electron&logoColor=white&style=flat-square) ![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=222&style=flat-square) ![Node.js](https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white&style=flat-square) ![Chromium](https://img.shields.io/badge/Chromium-4285F4?logo=googlechrome&logoColor=white&style=flat-square) ![SQLite](https://img.shields.io/badge/SQLite-003B57?logo=sqlite&logoColor=white&style=flat-square) ![MCP](https://img.shields.io/badge/MCP-181717?logo=modelcontextprotocol&logoColor=white&style=flat-square) |
 | **Tools & Platforms** | ![Git](https://img.shields.io/badge/Git-F05032?logo=git&logoColor=white&style=flat-square) ![GitHub](https://img.shields.io/badge/GitHub-181717?logo=github&logoColor=white&style=flat-square) ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white&style=flat-square) ![Linux](https://img.shields.io/badge/Linux-343846?logo=linux&logoColor=white&style=flat-square) ![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?logo=ubuntu&logoColor=white&style=flat-square) |
 
