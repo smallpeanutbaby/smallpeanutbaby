@@ -61,12 +61,6 @@
 ### 📊 GitHub Analytics
 
 <p align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=smallpeanutbaby&show_icons=true&hide_border=true&border_radius=12&bg_color=0,EC6C6C,FFD479,FFFC79,73FA79&theme=graywhite&count_private=true" alt="smallpeanutbaby's GitHub stats" />
-  &nbsp;
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=smallpeanutbaby&hide_border=true&border_radius=12&bg_color=0,73FA79,73FDFF,D783FF&theme=graywhite&layout=compact&count_private=true" alt="smallpeanutbaby's most used languages" />
-</p>
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=smallpeanutbaby&hide_border=true&border_radius=12&ring=A855F7&fire=F472B6&currStreakLabel=C084FC&sideLabels=CBD5E1&dates=94A3B8&currStreakNum=F8FAFC&sideNums=F8FAFC&background=0D1117" />
     <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=smallpeanutbaby&hide_border=true&border_radius=12&ring=8B5CF6&fire=EC4899&currStreakLabel=6366F1&sideLabels=4B5563&dates=6B7280&currStreakNum=111827&sideNums=111827&background=F8FAFC" />
